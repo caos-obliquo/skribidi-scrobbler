@@ -1,147 +1,220 @@
 [
   {
-    "videoId": "gbfC-zcZWw8",
-    "title": "We're Nobody",
-    "artist": "late night drive home",
-    "timestamp": 1796887111
+    "videoId": "2rovNxpx84I",
+    "title": "Future Worth Dying For",
+    "artist": "I Promised The World",
+    "timestamp": 1796951078
   },
   {
-    "videoId": "kxliRBpGNqc",
-    "title": "Instead Of Beauty, Branding",
-    "artist": "After The Sirens",
-    "timestamp": 1796886931
-  },
-  {
-    "videoId": "ysUTzme_Vao",
-    "title": "rachel",
-    "artist": "isobel",
-    "timestamp": 1796886751
-  },
-  {
-    "videoId": "TWm_LfKekC0",
-    "title": "Are you coming back?",
-    "artist": "cutting up the elephant",
-    "timestamp": 1796886571
-  },
-  {
-    "videoId": "y3bd6H30Fao",
-    "title": "heaven knows nobody now",
-    "artist": "kurt thompson",
-    "timestamp": 1796886391
-  },
-  {
-    "videoId": "o0SKvCDI1lk",
-    "title": "See You Tomorrow",
-    "artist": "Love Letter",
-    "timestamp": 1796886211
-  },
-  {
-    "videoId": "OdD0ALrLLL0",
-    "title": "ballista",
-    "artist": "at first, at first",
-    "timestamp": 1796886031
-  },
-  {
-    "videoId": "GwiNZNJxTN8",
-    "title": "All I Wanted",
-    "artist": "Paramore",
-    "timestamp": 1796885851
+    "videoId": "V0WRAYnGQ0s",
+    "title": "Nobody Here Is Leaving Priscilla Brook Alive",
+    "artist": "Her Words Kill",
+    "timestamp": 1796950898
   },
   {
     "videoId": "_ra2bVHQMkw",
     "title": "Sir This Is A Cutthroat Fashion",
     "artist": "Her Words Kill",
-    "timestamp": 1796885671
+    "timestamp": 1796950718
+  },
+  {
+    "videoId": "6OcLSF1H28E",
+    "title": "Death or Slumber",
+    "artist": "Sleep Casino",
+    "timestamp": 1796950538
+  },
+  {
+    "videoId": "7b2o3OF7p48",
+    "title": "Abbi",
+    "artist": "Vincemp3",
+    "timestamp": 1796950358
+  },
+  {
+    "videoId": "PU0ekiQnJhU",
+    "title": "mental disorder",
+    "artist": "C:/18hzr/breakcore",
+    "timestamp": 1796950178
+  },
+  {
+    "videoId": "h4IUhCadm7k",
+    "title": "Join Me In Death (Instrumental) [Slowed]",
+    "artist": "Eleanor",
+    "timestamp": 1796949998
+  },
+  {
+    "videoId": "z-96QOQ_epg",
+    "title": "The Sao Paulo Surprise (Brachycephalus Mania)",
+    "artist": "Phyllomedusa",
+    "timestamp": 1796949818
+  },
+  {
+    "videoId": "YPLACSTIlWo",
+    "title": "Males In Absence Of Asperities (Afrixalus vibekensis)",
+    "artist": "Phyllomedusa",
+    "timestamp": 1796949638
+  },
+  {
+    "videoId": "0_c8CUbM4PA",
+    "title": "Reborn After A Period Of Seeming-Death",
+    "artist": "Phyllomedusa",
+    "timestamp": 1796949458
+  },
+  {
+    "videoId": "vvYC3HYVxtM",
+    "title": "Spent My Day Rotting Away (Psychotic)",
+    "artist": "Phyllomedusa",
+    "timestamp": 1796949278
+  },
+  {
+    "videoId": "nZGp36chU78",
+    "title": "HIM- join me in death, demo 1998 (slowed)",
+    "artist": "sungirl111",
+    "timestamp": 1796949098
+  },
+  {
+    "videoId": "IK3nKs0KWq8",
+    "title": "Join Me In Death",
+    "artist": "HIM",
+    "timestamp": 1796948918
+  },
+  {
+    "videoId": "McTW7Ju1QoY",
+    "title": "discomfort in windows and doors",
+    "artist": "poorly wrote suicide note",
+    "timestamp": 1796948738
+  },
+  {
+    "videoId": "GmgIMoLGFcE",
+    "title": "just try not to read into it too much?",
+    "artist": "poorly wrote suicide note",
+    "timestamp": 1796948558
+  },
+  {
+    "videoId": "CTxH7qU-axA",
+    "title": "Bitches Love My White Belt",
+    "artist": "Febuary",
+    "timestamp": 1796948378
+  },
+  {
+    "videoId": "8SkcmL-BxRs",
+    "title": "No Way...",
+    "artist": "Febuary",
+    "timestamp": 1796948198
+  },
+  {
+    "videoId": "gbfC-zcZWw8",
+    "title": "We're Nobody",
+    "artist": "late night drive home"
+  },
+  {
+    "videoId": "kxliRBpGNqc",
+    "title": "Instead Of Beauty, Branding",
+    "artist": "After The Sirens"
+  },
+  {
+    "videoId": "ysUTzme_Vao",
+    "title": "rachel",
+    "artist": "isobel"
+  },
+  {
+    "videoId": "TWm_LfKekC0",
+    "title": "Are you coming back?",
+    "artist": "cutting up the elephant"
+  },
+  {
+    "videoId": "y3bd6H30Fao",
+    "title": "heaven knows nobody now",
+    "artist": "kurt thompson"
+  },
+  {
+    "videoId": "o0SKvCDI1lk",
+    "title": "See You Tomorrow",
+    "artist": "Love Letter"
+  },
+  {
+    "videoId": "OdD0ALrLLL0",
+    "title": "ballista",
+    "artist": "at first, at first"
+  },
+  {
+    "videoId": "GwiNZNJxTN8",
+    "title": "All I Wanted",
+    "artist": "Paramore"
   },
   {
     "videoId": "pz-FpR-pTFs",
     "title": "Orion",
-    "artist": "Hail The Sun",
-    "timestamp": 1796885491
+    "artist": "Hail The Sun"
   },
   {
     "videoId": "GkM6J78psLw",
     "title": "Lovebird",
-    "artist": "idialedyournumber",
-    "timestamp": 1796885311
+    "artist": "idialedyournumber"
   },
   {
     "videoId": "wLUhz-07pfA",
     "title": "Relax / Divide",
-    "artist": "Hail The Sun",
-    "timestamp": 1796885131
+    "artist": "Hail The Sun"
   },
   {
     "videoId": "IzHhc4Ty0ZQ",
     "title": "Artemisia",
-    "artist": "Nvblado",
-    "timestamp": 1796884951
+    "artist": "Nvblado"
   },
   {
     "videoId": "RrZMq5uS420",
     "title": "Cracking Peaches",
-    "artist": "Phyllomedusa",
-    "timestamp": 1796884771
+    "artist": "Phyllomedusa"
   },
   {
     "videoId": "qcwNr5Y0NWs",
     "title": "Demm.bones",
-    "artist": "Phyllomedusa",
-    "timestamp": 1796884591
+    "artist": "Phyllomedusa"
   },
   {
     "videoId": "25J0GG4kUzA",
     "title": "Toda Hora em Vv",
-    "artist": "DJ 2L De Vila Velha , DJ KN DE VILA VELHA , Mc gorran & Mc mv",
-    "timestamp": 1796884411
+    "artist": "DJ 2L De Vila Velha , DJ KN DE VILA VELHA , Mc gorran & Mc mv"
   },
   {
     "videoId": "dvA9IS7G7Sc",
     "title": "i wanted to be a singer",
-    "artist": "PISS",
-    "timestamp": 1796884231
+    "artist": "PISS"
   },
   {
     "videoId": "g0U8ZIUxakY",
     "title": "Late December",
-    "artist": "SeeYouSpaceCowboy",
-    "timestamp": 1796884051
+    "artist": "SeeYouSpaceCowboy"
   },
   {
     "videoId": "AbrSnAiF8-8",
     "title": "I Drive by a Light Store on the Way to Your House",
-    "artist": "Worst Party Ever",
-    "timestamp": 1796883871
+    "artist": "Worst Party Ever"
   },
   {
     "videoId": "exbyJCu-QXA",
     "title": "pictures of you by the cure",
-    "artist": "empty parking lot",
-    "timestamp": 1796883691
+    "artist": "empty parking lot"
   },
   {
     "videoId": "7nOrCK8n_RI",
     "title": "Tongue Tied",
-    "artist": "Free Throw",
-    "timestamp": 1796883511
+    "artist": "Free Throw"
   },
   {
     "videoId": "h8Xpv8SvTyY",
     "title": "My Neck Is Begging To Be Slit",
-    "artist": "Phyllomedusa",
-    "timestamp": 1796883331
+    "artist": "Phyllomedusa"
   },
   {
     "videoId": "Bia7oTNjMh0",
     "title": "stupid horse",
-    "artist": "100 gecs , Laura Les & Dylan Brady",
-    "timestamp": 1796883151
+    "artist": "100 gecs , Laura Les & Dylan Brady"
   },
   {
     "videoId": "oYOPz1vqeZU",
     "title": "Dumbest Girl Alive",
-    "artist": "100 gecs",
-    "timestamp": 1796882971
+    "artist": "100 gecs"
   },
   {
     "videoId": "LRaGBxlh00c",
@@ -156,16 +229,6 @@
   {
     "videoId": "Wt1mXcssPgs",
     "title": "Kill Yourself If You Have Tinder",
-    "artist": "Febuary"
-  },
-  {
-    "videoId": "CTxH7qU-axA",
-    "title": "Bitches Love My White Belt",
-    "artist": "Febuary"
-  },
-  {
-    "videoId": "8SkcmL-BxRs",
-    "title": "No Way...",
     "artist": "Febuary"
   },
   {
@@ -952,75 +1015,5 @@
     "videoId": "VnKaFtwQ4O4",
     "title": "Unstoppable Lymphatic Liquefaction",
     "artist": "Pharmacist"
-  },
-  {
-    "videoId": "0zD_bArMbJQ",
-    "title": "Taking Care of Business... split FULL ALBUM (2021 - Goregrind / Deathgrind)",
-    "artist": "Putrid Stu / Fluids"
-  },
-  {
-    "videoId": "Y8znFk5ZXDs",
-    "title": "Putrid Stu",
-    "artist": "Finna Get You High"
-  },
-  {
-    "videoId": "eR11sbtmisM",
-    "title": "Decapitation Fornication",
-    "artist": "Infant Annihilator"
-  },
-  {
-    "videoId": "HzZZzCsgwvU",
-    "title": "Behold The Crown",
-    "artist": "After The Burial"
-  },
-  {
-    "videoId": "ZjUmv9v7HJo",
-    "title": "Virginity Ripped From The Holes Of Sin",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "wA0lk3ALnAM",
-    "title": "They Multiply, I Liquify (I'll Chop You Up, Bitch)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "WftssJYhtqA",
-    "title": "Two Beers In",
-    "artist": "Free Throw"
-  },
-  {
-    "videoId": "USo0sAaJKR0",
-    "title": "Hotline Bling",
-    "artist": "Drake"
-  },
-  {
-    "videoId": "FrsOnNxIrg8",
-    "title": "God's Plan",
-    "artist": "Drake"
-  },
-  {
-    "videoId": "XX4EpkR-Sp4",
-    "title": "Climbing Up the Walls",
-    "artist": "Radiohead"
-  },
-  {
-    "videoId": "asJybya4WSw",
-    "title": "Skin",
-    "artist": "2hollis"
-  },
-  {
-    "videoId": "hjlNzuB-cNQ",
-    "title": "I Don't Wanna Be Me",
-    "artist": "Type O Negative"
-  },
-  {
-    "videoId": "BBCwJdg1UlE",
-    "title": "Famous Prophets (Stars)",
-    "artist": "Car Seat Headrest"
-  },
-  {
-    "videoId": "eBnZFat4STI",
-    "title": "We Exist",
-    "artist": "Arcade Fire"
   }
 ]
