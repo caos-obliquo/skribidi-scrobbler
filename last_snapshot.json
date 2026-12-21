@@ -1,213 +1,388 @@
 [
   {
+    "videoId": "TcA_vSQ34kE",
+    "title": "Down In A Hole (Live at the Majestic Theatre, Brooklyn, NY - April 1996)",
+    "artist": "Alice In Chains",
+    "timestamp": 1797825678
+  },
+  {
+    "videoId": "I8-4JHeMS4w",
+    "title": "Nutshell (Unplugged)",
+    "artist": "Alice In Chains",
+    "timestamp": 1797825498
+  },
+  {
+    "videoId": "ZUqBglpHTO0",
+    "title": "Rooster (2022 Remaster)",
+    "artist": "Alice In Chains",
+    "timestamp": 1797825318
+  },
+  {
+    "videoId": "OO_GFpi5WaY",
+    "title": "Possibly in Michigan",
+    "artist": "septemberistheonlytimeidontthinkofyou",
+    "timestamp": 1797825138
+  },
+  {
+    "videoId": "i4Wlt_A1EP0",
+    "title": "Through The Weight of Confessions",
+    "artist": "Blaire",
+    "timestamp": 1797824958
+  },
+  {
+    "videoId": "52q6axxX9Wk",
+    "title": "lillian jones KO",
+    "artist": "Sherane",
+    "timestamp": 1797824778
+  },
+  {
+    "videoId": "RZzKTvDIG_8",
+    "title": "Sin in My Heart",
+    "artist": "Gulch",
+    "timestamp": 1797824598
+  },
+  {
+    "videoId": "Hf_zG8mtAuQ",
+    "title": "Shallow Reflective Pools of Guilt",
+    "artist": "Gulch",
+    "timestamp": 1797824418
+  },
+  {
+    "videoId": "erRpiNJwBbI",
+    "title": "All Fall Down the Well",
+    "artist": "Gulch",
+    "timestamp": 1797824238
+  },
+  {
+    "videoId": "zNlYmCirs0w",
+    "title": "Fucking Towards Salvation",
+    "artist": "Gulch",
+    "timestamp": 1797824058
+  },
+  {
+    "videoId": "hsCO4M5nXi4",
+    "title": "Lie, Deny, Sanctify",
+    "artist": "Gulch",
+    "timestamp": 1797823878
+  },
+  {
+    "videoId": "U-0xJaI4RIY",
+    "title": "Self-Inflicted Mental Terror",
+    "artist": "Gulch",
+    "timestamp": 1797823698
+  },
+  {
+    "videoId": "AVBsjwqh13U",
+    "title": "Cries of Pleasure, Heavenly Pain",
+    "artist": "Gulch",
+    "timestamp": 1797823518
+  },
+  {
+    "videoId": "3lkzf2GXjW4",
+    "title": "Impenetrable Cerebral Fortress",
+    "artist": "Gulch",
+    "timestamp": 1797823338
+  },
+  {
+    "videoId": "2h4JNIX4_1w",
+    "title": "Fence Walker",
+    "artist": "Sunami",
+    "timestamp": 1797823158
+  },
+  {
+    "videoId": "GsffqbUPktw",
+    "title": "Doubt",
+    "artist": "Sunami",
+    "timestamp": 1797822978
+  },
+  {
+    "videoId": "yb84NeAjUPQ",
+    "title": "Y.A.B.",
+    "artist": "Sunami",
+    "timestamp": 1797822798
+  },
+  {
+    "videoId": "UG41FEEwlSk",
+    "title": "Feds Watchin'",
+    "artist": "Sunami",
+    "timestamp": 1797822618
+  },
+  {
+    "videoId": "l_3F-c9VPpU",
+    "title": "Mind Your Business",
+    "artist": "Sunami",
+    "timestamp": 1797822438
+  },
+  {
+    "videoId": "yMMBT6PnAfc",
+    "title": "Gate Crasher",
+    "artist": "Sunami",
+    "timestamp": 1797822258
+  },
+  {
+    "videoId": "irDm6dNkdeU",
+    "title": "Scare Tactics",
+    "artist": "Twenty One Children",
+    "timestamp": 1797822078
+  },
+  {
+    "videoId": "emrLq0tJzB8",
+    "title": "Kasi Ghost Stories",
+    "artist": "Twenty One Children",
+    "timestamp": 1797821898
+  },
+  {
+    "videoId": "ax5DBK7LxLs",
+    "title": "Rain Dance",
+    "artist": "Twenty One Children",
+    "timestamp": 1797821718
+  },
+  {
+    "videoId": "zDpZdptsl54",
+    "title": "Talk Shows",
+    "artist": "Twenty One Children",
+    "timestamp": 1797821538
+  },
+  {
+    "videoId": "9ljuqPNedvE",
+    "title": "Fine Wine",
+    "artist": "Twenty One Children",
+    "timestamp": 1797821358
+  },
+  {
+    "videoId": "H1lraCAUMgU",
+    "title": "Corner Knife and Bullet",
+    "artist": "Twenty One Children",
+    "timestamp": 1797821178
+  },
+  {
+    "videoId": "lpV4y_3JMkQ",
+    "title": "99",
+    "artist": "Twenty One Children",
+    "timestamp": 1797820998
+  },
+  {
+    "videoId": "s4nBCruvY24",
+    "title": "Life Thing",
+    "artist": "Twenty One Children",
+    "timestamp": 1797820818
+  },
+  {
+    "videoId": "efNjp44FKnQ",
+    "title": "Looney Bin",
+    "artist": "Twenty One Children",
+    "timestamp": 1797820638
+  },
+  {
+    "videoId": "caP7OfHd7bw",
+    "title": "Ice Cube",
+    "artist": "Twenty One Children",
+    "timestamp": 1797820458
+  },
+  {
+    "videoId": "VJY9x6Rd0RE",
+    "title": "SCAB",
+    "artist": "Twenty One Children",
+    "timestamp": 1797820278
+  },
+  {
+    "videoId": "4Hf-Jv6SU-4",
+    "title": "Twelve-Spurt Somaticoperigeusia Kinemusculapathsaporrhagilysis",
+    "artist": "Phyllomedusa",
+    "timestamp": 1797820098
+  },
+  {
+    "videoId": "U7ha6xY-Nro",
+    "title": "A History of Bad Men",
+    "artist": "Melvins",
+    "timestamp": 1797819918
+  },
+  {
+    "videoId": "KZXRvu4mS9Q",
+    "title": "Stress Builds Character",
+    "artist": "Dystopia",
+    "timestamp": 1797819738
+  },
+  {
+    "videoId": "CEVp_zWEyTI",
+    "title": "Backstabber",
+    "artist": "Dystopia",
+    "timestamp": 1797819558
+  },
+  {
     "videoId": "qe2HUKmlOA8",
     "title": "Blank (remastered 2007)",
-    "artist": "Eyehategod",
-    "timestamp": 1797807676
+    "artist": "Eyehategod"
   },
   {
     "videoId": "OVOW5DlZVSY",
     "title": "Throw Yourself to the Sword",
-    "artist": "Die Spitz",
-    "timestamp": 1797807496
+    "artist": "Die Spitz"
   },
   {
     "videoId": "iTOZ4snT7Sg",
     "title": "It Ain't Like That",
-    "artist": "Alice in Chains",
-    "timestamp": 1797807316
+    "artist": "Alice in Chains"
   },
   {
     "videoId": "WAehv0AGf0o",
     "title": "Return to Flesh",
-    "artist": "Cannibal Corpse",
-    "timestamp": 1797807136
+    "artist": "Cannibal Corpse"
   },
   {
     "videoId": "kkTuJVZz8Q8",
     "title": "Pulverized",
-    "artist": "Cannibal Corpse",
-    "timestamp": 1797806956
+    "artist": "Cannibal Corpse"
   },
   {
     "videoId": "WwaqQa19PyY",
     "title": "Stripped, Raped, and Strangled",
-    "artist": "Cannibal Corpse",
-    "timestamp": 1797806776
+    "artist": "Cannibal Corpse"
   },
   {
     "videoId": "beZA81n2whE",
     "title": "Me Mushy",
-    "artist": "Phyllomedusa",
-    "timestamp": 1797806596
+    "artist": "Phyllomedusa"
   },
   {
     "videoId": "v4NOS19YVvo",
     "title": "I Can't Unbludgeon You, Bitch",
-    "artist": "Phyllomedusa",
-    "timestamp": 1797806416
+    "artist": "Phyllomedusa"
   },
   {
     "videoId": "3UHKlfywGig",
     "title": "Crown of Horns",
-    "artist": "Cryptopsy",
-    "timestamp": 1797806236
+    "artist": "Cryptopsy"
   },
   {
     "videoId": "FbA6OJDiaGU",
     "title": "Slit Your Guts",
-    "artist": "Cryptopsy",
-    "timestamp": 1797806056
+    "artist": "Cryptopsy"
   },
   {
     "videoId": "gBPvmrZChOg",
     "title": "Messiah",
-    "artist": "Hellhammer",
-    "timestamp": 1797805876
+    "artist": "Hellhammer"
   },
   {
     "videoId": "dFzUAgJfecE",
     "title": "Russian Roulette",
-    "artist": "Rot",
-    "timestamp": 1797805696
+    "artist": "Rot"
   },
   {
     "videoId": "P6F9iDTnlvw",
     "title": "Restricted",
-    "artist": "Rot",
-    "timestamp": 1797805516
+    "artist": "Rot"
   },
   {
     "videoId": "LJe8kCliNd0",
     "title": "Pathetic White Man",
-    "artist": "ROT & Facada",
-    "timestamp": 1797805336
+    "artist": "ROT & Facada"
   },
   {
     "videoId": "f4Y2UnTBbOo",
     "title": "Fatality?",
-    "artist": "Rot",
-    "timestamp": 1797805156
+    "artist": "Rot"
   },
   {
     "videoId": "I2m4SA0WnMs",
     "title": "Vessel Deserted",
-    "artist": "Full of Hell",
-    "timestamp": 1797804976
+    "artist": "Full of Hell"
   },
   {
     "videoId": "6huwS7MmuyE",
     "title": "Succumb to the Pressure",
-    "artist": "Disrupt",
-    "timestamp": 1797804796
+    "artist": "Disrupt"
   },
   {
     "videoId": "hZbeUeYOiCM",
     "title": "Leave Me Be",
-    "artist": "Disrupt",
-    "timestamp": 1797804616
+    "artist": "Disrupt"
   },
   {
     "videoId": "t7Pp3FR1AdM",
     "title": "Trapped",
-    "artist": "Disrupt",
-    "timestamp": 1797804436
+    "artist": "Disrupt"
   },
   {
     "videoId": "Gv0zTMtX7eo",
     "title": "Another Cycle",
-    "artist": "Infant Island",
-    "timestamp": 1797804256
+    "artist": "Infant Island"
   },
   {
     "videoId": "vzmOSpsGl4Q",
     "title": "Prayer of Hatred",
-    "artist": "Morbid Angel",
-    "timestamp": 1797804076
+    "artist": "Morbid Angel"
   },
   {
     "videoId": "36eC3xmeNR0",
     "title": "Immortal Rites",
-    "artist": "Morbid Angel",
-    "timestamp": 1797803896
+    "artist": "Morbid Angel"
   },
   {
     "videoId": "RNF0ePUtP9c",
     "title": "Fucked with a Knife",
-    "artist": "Cannibal Corpse",
-    "timestamp": 1797803716
+    "artist": "Cannibal Corpse"
   },
   {
     "videoId": "A5sRzGLKkJo",
     "title": "Killing On Adrenaline",
-    "artist": "Dying Fetus",
-    "timestamp": 1797803536
+    "artist": "Dying Fetus"
   },
   {
     "videoId": "ECRbEM9Mwcs",
     "title": "Executioner's Tax (Swing of the Axe)",
-    "artist": "Power Trip",
-    "timestamp": 1797803356
+    "artist": "Power Trip"
   },
   {
     "videoId": "rodV-pLrPCg",
     "title": "All I Hate",
-    "artist": "Guilt Trip",
-    "timestamp": 1797803176
+    "artist": "Guilt Trip"
   },
   {
     "videoId": "8ZzalcXX7Zw",
     "title": "Outro",
-    "artist": "PeelingFlesh",
-    "timestamp": 1797802996
+    "artist": "PeelingFlesh"
   },
   {
     "videoId": "gzQOd0p9MBc",
     "title": "Creepin' Out The Cut (feat. Liturgy)",
-    "artist": "PeelingFlesh",
-    "timestamp": 1797802816
+    "artist": "PeelingFlesh"
   },
   {
     "videoId": "xztKmkx1ZVs",
     "title": "The G Code (feat. Despised Icon)",
-    "artist": "PeelingFlesh",
-    "timestamp": 1797802636
+    "artist": "PeelingFlesh"
   },
   {
     "videoId": "uPaxi0KOG7I",
     "title": "Shoot 2 Kill",
-    "artist": "PeelingFlesh",
-    "timestamp": 1797802456
+    "artist": "PeelingFlesh"
   },
   {
     "videoId": "odLfChIcyOE",
     "title": "First Cut is the Deepest (One Way Dance)",
-    "artist": "holder",
-    "timestamp": 1797802276
+    "artist": "holder"
   },
   {
     "videoId": "0MiECTJLwsY",
     "title": "by the wings of a tragedy",
-    "artist": "septemberistheonlytimeidontthinkofyou",
-    "timestamp": 1797802096
+    "artist": "septemberistheonlytimeidontthinkofyou"
   },
   {
     "videoId": "z1HHXoeWi7I",
     "title": "Sailin' On",
-    "artist": "Bad Brains",
-    "timestamp": 1797801916
+    "artist": "Bad Brains"
   },
   {
     "videoId": "grixlGSNS6U",
     "title": "Banned in D.C.",
-    "artist": "Bad Brains",
-    "timestamp": 1797801736
+    "artist": "Bad Brains"
   },
   {
     "videoId": "9ssnj1jN6Oc",
     "title": "atualiza meu contato",
-    "artist": "suicidio ideologico, geni",
-    "timestamp": 1797801556
+    "artist": "suicidio ideologico, geni"
   },
   {
     "videoId": "Qus4_7cVmiE",
@@ -853,180 +1028,5 @@
     "videoId": "XlppZKMYNys",
     "title": "Such Small Hands",
     "artist": "La Dispute"
-  },
-  {
-    "videoId": "8FZstbYG3H0",
-    "title": "Beautiful Things Are Better Left Dead",
-    "artist": "April's Love Affair"
-  },
-  {
-    "videoId": "rzlWtT9ZDC8",
-    "title": "the world is a beautiful place but that doesn't change anything about the way that i feel",
-    "artist": "shortstop"
-  },
-  {
-    "videoId": "-87JJDAvw5E",
-    "title": "Make Me Beautiful",
-    "artist": "Her Words Kill"
-  },
-  {
-    "videoId": "_ieeulDeK_w",
-    "title": "1:15",
-    "artist": "i will be pretty when i die , Gustavo Nome & Goth Lipstick"
-  },
-  {
-    "videoId": "feastetea7g",
-    "title": "Art Is Red",
-    "artist": "Her Words Kill"
-  },
-  {
-    "videoId": "_ra2bVHQMkw",
-    "title": "Sir This Is A Cutthroat Fashion",
-    "artist": "Her Words Kill"
-  },
-  {
-    "videoId": "7xYwtiyHpeA",
-    "title": "My Zoopsia Is Ruthless (Axolotls)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "JrpxrjujfrM",
-    "title": "being there for you was my downfall",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "xPzoHopP2fc",
-    "title": "M.A.U.L.I.N.G.",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "S4bYYfNA4jk",
-    "title": "When The Knife Handle Breaks, You Must Improvise",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "_eVdwsihvNQ",
-    "title": "Creepin Like a Hitman/Braynestoo (alternate)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "OuxpbPAdkSM",
-    "title": "Schema Of Pet Store Riots",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "2v9Ga28pcnk",
-    "title": "Sooglossus Gardineri",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "btuuW-A48-s",
-    "title": "STDs Last Longer Than Their Bodies Do",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "Ep9ZiGfj-jc",
-    "title": "Nothing Nowhere All At Once",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "UZ32nZ0TZJc",
-    "title": "Convoluted Procedures in the Caring of Mistreated Amphibians",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "j2gOVYP1tnk",
-    "title": "Hoarse Trachycephalus Throat (Wandering the Hidden Canopies...i Am Arboreal!)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "6LOXZq9UM_c",
-    "title": "Semitransparent Eyelids (Typical Agalychnis Paranoia)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "x7J5tQ5ZCF0",
-    "title": "Putrefactive Frog Liquids II",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "Qq6kc8CtD1M",
-    "title": "Stay Fucking Branchiate",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "SzRNCPTCyn4",
-    "title": "Cloven the Nape First",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "TScSTkRaaJI",
-    "title": "Mr. Warty",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "vY39qSW-yX8",
-    "title": "My Hindlegs in the Air as I Call for Females",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "d4jGI3AFnuA",
-    "title": "I Stay Hoppin From Bitches (Alternate)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "JCBkfZtTQrU",
-    "title": "Natural Hylid Stink Skin Repellent",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "g7g7DbVwCo0",
-    "title": "Hylorina, the Understory Savage (Demo)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "2geVDPFeBNM",
-    "title": "Enhancing Oxygen by Swaying in the Water",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "bYZR12dGn_I",
-    "title": "Hope Floats",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "59zmgHBHmLE",
-    "title": "Frog with a Secret",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "Ls6MsvEXwmI",
-    "title": "Tadpole Feast on a Swollen Fetus (Metamorphic Munching Of Kidney)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "y86B8PBx9G0",
-    "title": "Fluctuations (In Adult Populations)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "EBZWTxEI_XE",
-    "title": "Seasonal Depression (alternate)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "uE7Kw3KsTPo",
-    "title": "Put a Hole in Your Abuser",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "aTPO5KtTR9I",
-    "title": "Creating Vaculose Undulating Rumple (alternate)",
-    "artist": "Phyllomedusa"
-  },
-  {
-    "videoId": "C66f0FxYdGQ",
-    "title": "Froggie Kill Me",
-    "artist": "Phyllomedusa"
   }
 ]
